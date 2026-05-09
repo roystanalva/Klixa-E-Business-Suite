@@ -1,0 +1,16 @@
+{
+  "name": "oracle-ebs-backend",
+  "version": "1.0.0",
+  "description": "Oracle EBS-inspired Order Management & Inventory Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "sql.js": "^1.10.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "uuid": "^9.0.0"
+  }
+}
